@@ -1,0 +1,15 @@
+{
+	"mcpServers": {
+		"github-lab": {
+			"type": "http",
+			"url": "https://api.githubcopilot.com/mcp/",
+			"tools": [
+				"*"
+			],
+			"headers": {
+				"X-MCP-Toolsets": "repos,issues,pull_requests",
+				"X-MCP-Readonly": "true"
+			}
+		}
+	}
+}
